@@ -1,6 +1,6 @@
 Supply and Demand Simulator
 
-Demo Video: [Video link to be added]
+Demo Video: https://drive.google.com/file/d/11C8l4B_-uhIFhIXlIHBY7rYOPFAsOhBl/view?usp=drive_link
 
 1. Project Description
 
